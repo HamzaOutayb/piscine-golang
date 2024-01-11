@@ -1,7 +1,7 @@
-package main
+package piscine
 
 func Swap(a *int, b *int) {
-	c := 0
+	var c int
 	c = *a
 	*a = *b
 	*b = c
