@@ -1,5 +1,5 @@
-package main
-import "fmt"
+package piscine
+
 func StrRev(s string) string {
 	d := 0
 	var h string
