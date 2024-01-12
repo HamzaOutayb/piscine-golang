@@ -3,12 +3,11 @@ package piscine
 func StrRev(s string) string {
 	d := 0
 	var h string
-	for range s{
+	for range s {
 		d++
 	}
-	for i := d - 1; i >= 0; i--{
+	for i := d - 1; i >= 0; i-- {
 		h = h + string(s[i])
 	}
 	return h
 }
-
