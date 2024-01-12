@@ -1,9 +1,25 @@
 package main
 
-func StrLen(s string) int {
-	a := 0
-	for range s {
-		a++
+import "fmt"
+
+func StrRev(s string) string {
+	d := 0
+	var h string
+
+	for range s{
+		d++
 	}
-	return a
+
+	for i := d - 1; i >= 0; i--{
+		h = h + string(s[i])
+	}
+
+	return h
 }
+
+func main() {
+	s := "Hello World!"
+	s = StrRev(s)
+	fmt.Println(s)
+}
+
