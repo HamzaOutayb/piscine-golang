@@ -1,9 +1,15 @@
-package piscine
+package main
 
 func IterativeFactorial(nb int) int {
-	if nb == 1 {
-		return nb
+	k := 1
+	if nb < 0 || nb > 31 {
+		return 0
+	} else if nb == 0 {
+		return 1
+	} else {
+		for i := nb; i > 0; i-- {
+			k = k * i
+		}
 	}
-
-	return nb * IterativeFactorial(nb-1)
+	return k
 }
