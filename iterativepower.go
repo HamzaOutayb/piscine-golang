@@ -1,12 +1,15 @@
 package piscine
 
-func IterativePower(nb int, power int) int {
-	result := 1
+func RecursivePower(nb int, power int) int {
 	if power < 0 {
 		return 0
+	} else if power == 1 {
+		return 1
 	}
-	for i := 0; i < power; i++ {
-		result = result * nb
-	}
-	return result
+
+	return nb * RecursivePower(nb, power-1)
+}
+
+func main() {
+	fmt.Println(RecursivePower(4, 3))
 }
