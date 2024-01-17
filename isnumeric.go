@@ -1,4 +1,4 @@
-package main
+package piscine
 
 func IsNumeric(s string) bool {
 	for _, a := range s {
