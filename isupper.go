@@ -1,0 +1,10 @@
+package main
+
+func IsUpper(s string) bool {
+	for _, a := range s {
+		if a >= 'A' && a <= 'Z' {
+			return true
+		}
+	}
+	return false
+}
