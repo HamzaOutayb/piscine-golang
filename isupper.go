@@ -2,9 +2,9 @@ package piscine
 
 func IsUpper(s string) bool {
 	for _, a := range s {
-		if a >= 'A' && a <= 'Z' {
-			return true
+		if a < 'A' || a > 'Z' {
+			return false
 		}
 	}
-	return false
+	return true
 }
