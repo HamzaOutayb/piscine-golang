@@ -1,4 +1,4 @@
-package main
+package piscine
 
 import "github.com/01-edu/z01"
 
@@ -23,10 +23,4 @@ func PrintNbrInOrder(n int) {
 	for _, m := range c {
 		z01.PrintRune(rune(m + 48))
 	}
-}
-
-func main() {
-	PrintNbrInOrder(321)
-	PrintNbrInOrder(0)
-	PrintNbrInOrder(321)
 }
