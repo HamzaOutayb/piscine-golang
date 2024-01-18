@@ -1,15 +1,13 @@
 package piscine
 
-import (
-	"github.com/01-edu/z01"
-)
+import "github.com/01-edu/z01"
 
 func PrintNbrInOrder(n int) {
 	if n == 0 {
 		z01.PrintRune(48)
 	}
 	c := []int{}
-	for i := 0; i < n; i++ {
+	for i := 0; n > 0; i++ {
 		c = append(c, n%10)
 		n /= 10
 	}
