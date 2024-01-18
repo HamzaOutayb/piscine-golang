@@ -13,7 +13,7 @@ func PrintNbrInOrder(n int) {
 	}
 	for i := 0; i < len(c); i++ {
 		for j := i + 1; j < len(c); j++ {
-			if c[i] > c[j] {
+			if c[i] < c[j] {
 				k := c[i]
 				c[i] = c[j]
 				c[j] = k
