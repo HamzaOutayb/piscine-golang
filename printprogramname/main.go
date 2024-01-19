@@ -1,10 +1,15 @@
 package main
 
-import "github.com/01-edu/z01"
+import (
+	"os"
 
-func main(){
-	for i, v range os.Args[0]{
-		if (i > 1){
+	"github.com/01-edu/z01"
+)
+
+func main() {
+	k := os.Args
+	for i, v := range k[0] {
+		if i > 1 {
 			z01.PrintRune(v)
 		}
 	}
