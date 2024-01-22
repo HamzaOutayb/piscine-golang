@@ -1,9 +1,9 @@
 package main
 
-import 
-(
-	 "github.com/01-edu/z01"
-	 	"os"
+import (
+	"os"
+
+	"github.com/01-edu/z01"
 )
 
 func printStr(s string) {
@@ -22,7 +22,7 @@ func isEven(nbr int) bool {
 }
 
 func main() {
-	r := os.Args[1:] 
+	r := os.Args[1:]
 	lengthOfArg := len(r)
 	what := isEven(lengthOfArg)
 
