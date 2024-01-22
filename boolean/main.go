@@ -27,8 +27,8 @@ func main() {
 	what := isEven(lengthOfArg)
 
 	if what == true {
-		printStr("I have an even number of arguments ")
+		printStr("I have an even number of arguments")
 	} else {
-		printStr("I have an odd number of arguments ")
+		printStr("I have an odd number of arguments")
 	}
 }
