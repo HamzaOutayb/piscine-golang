@@ -7,7 +7,7 @@ type point struct {
 	y int
 }
 
-var m string = "x = 41, y = 21\n"
+var m string = "x = 42, y = 21\n"
 
 func setPoint(ptr *point) {
 	ptr.x = 42
