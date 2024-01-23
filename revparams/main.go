@@ -7,9 +7,9 @@ import (
 )
 
 func main() {
-	m := len(os.Args[1:])
-	for i := m - 1; i >= 0; i-- {
-		for _, k := range os.Args[1:][i] {
+	m := os.Args[1:]
+	for  i := len(m)-1; i >= 0 ;i-- {
+		for _, k := range m[i] {
 			z01.PrintRune(k)
 		}
 		z01.PrintRune('\n')
