@@ -6,7 +6,7 @@ import (
 )
 
 func main() {
-	file, err := os.Open("quest8.txt")
+	_, err := os.Open("quest8.txt")
 	if err != nil {
 		fmt.Println("h")
 	}
@@ -17,9 +17,6 @@ func main() {
 		fmt.Println("Too many arguments")
 		return
 	} else {
-		arr := make([]byte, 21)
-		file.Read(arr)
-		fmt.Printf(string(arr))
-		file.Close()
+		fmt.Println("Almost there!!")
 	}
 }
