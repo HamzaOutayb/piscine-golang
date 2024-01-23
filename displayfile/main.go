@@ -18,6 +18,6 @@ func main() {
 	} else if len(os.Args) > 2 {
 		fmt.Println("Too many arguments")
 	} else {
-		fmt.Printf("Almost there!!")
+		fmt.Println("Almost there!!")
 	}
 }
