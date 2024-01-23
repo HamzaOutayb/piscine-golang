@@ -18,8 +18,8 @@ func main() {
 		return
 	} else {
 		arr := make([]byte, 21)
-	file.Read(arr)
-	fmt.Println(string(arr))
-	file.Close()
+		file.Read(arr)
+		fmt.Println(string(arr))
+		file.Close()
 	}
 }
