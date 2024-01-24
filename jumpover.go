@@ -1,11 +1,6 @@
-package main
+package piscine
 
-import ( 
-
-		"fmt"
-		"github.com/01-edu/z01"
-
-		)
+import "github.com/01-edu/z01"
 
 func JumpOver(str string) string {
 	var m string
@@ -14,11 +9,4 @@ func JumpOver(str string) string {
 	}
 	z01.PrintRune('\n')
 	return m
-}
-
-func main() {
-	fmt.Print(JumpOver("1010101010"))
-	fmt.Print(JumpOver(""))
-	fmt.Print(JumpOver("t w e l v e"))
-	fmt.Print(JumpOver("12"))
 }
