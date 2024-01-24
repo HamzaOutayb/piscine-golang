@@ -13,5 +13,5 @@ func Abort(a, b, c, d, e int) int {
 			}
 		}
 	}
-	return [2]
+	return m[2]
 }
