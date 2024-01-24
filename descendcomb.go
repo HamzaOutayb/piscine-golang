@@ -1,13 +1,15 @@
-package piscine
+package main
 
 import "github.com/01-edu/z01"
 
 func DescendComb() {
 	for a := '9'; a >= '0'; a-- {
-		for b := '9'; b >= '1'; b-- {
+		for b := '9'; b >= '0'; b-- {
 			for c := '9'; c >= '0'; c-- {
-				for d := '8'; d >= '0'; d-- {
-					if !(a == b && b == c && c == d || b <= d) {
+				for d := '9'; d >= '0'; d-- {
+					m := int(a)*10 + int(b)
+					n := int(c)*10 + int(d)
+					if m > n {
 						z01.PrintRune(a)
 						z01.PrintRune(b)
 						z01.PrintRune(' ')
@@ -22,4 +24,8 @@ func DescendComb() {
 			}
 		}
 	}
+}
+
+func main() {
+	DescendComb()
 }
