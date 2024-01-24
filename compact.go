@@ -7,5 +7,6 @@ func Compact(ptr *[]string) int {
 			m = append(m, v)
 		}
 	}
+	*ptr = m
 	return len(m)
 }
