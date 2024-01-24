@@ -9,7 +9,7 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 		}
 	}
 	for j := len(a); j > 0; j-- {
-		if f(a[j], a[j+1]) < 0 {
+		if f(a[j], a[j-1]) < 0 {
 			r3 = false
 		}
 	}
