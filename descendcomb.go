@@ -5,8 +5,8 @@ import "github.com/01-edu/z01"
 func DescendComb() {
 	for a := '9'; a < '0'; a-- {
 		for b := '9'; b < '1'; b-- {
-			for c := '9'; c < '0'; c++ {
-				for d := b - '1'; d < '0'; d++ {
+			for c := '9'; c < '0'; c-- {
+				for d := b - '1'; d < '0'; d-- {
 					if !(a == b && b == c && c == d || b <= d) {
 						z01.PrintRune(a)
 						z01.PrintRune(b)
