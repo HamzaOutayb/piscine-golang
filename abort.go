@@ -12,9 +12,6 @@ func Abort(a, b, c, d, e int) int {
 				m[j] = c
 			}
 		}
-		if i == k {
-			r = m[i]
-		}
 	}
-	return r
+	return [2]
 }
