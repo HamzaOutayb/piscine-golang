@@ -8,4 +8,3 @@ func DealAPackOfCards(deck []int) {
 	fmt.Printf("Player 3: %v, %v, %v\n", deck[6], deck[7], deck[8])
 	fmt.Printf("Player 4: %v, %v, %v\n", deck[9], deck[10], deck[11])
 }
-
