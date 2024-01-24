@@ -23,5 +23,3 @@ func DescendComb() {
 		}
 	}
 }
-
-
