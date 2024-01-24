@@ -7,15 +7,16 @@ func DescendComb() {
 		for b := '9'; b < '1'; b-- {
 			for c := '9'; c < '0'; c++ {
 				for d := b - '1'; d < '0'; d++ {
-					if (b < d &&  )
-					z01.PrintRune(a)
-					z01.PrintRune(b)
-					z01.PrintRune(' ')
-					z01.PrintRune(c)
-					z01.PrintRune(d)
-					if !(a == '0' && b == '1' && c == '0' && d == '0') {
-						z01.PrintRune(',')
+					if !(a == b && b == c && c == d || b <= d) {
+						z01.PrintRune(a)
+						z01.PrintRune(b)
 						z01.PrintRune(' ')
+						z01.PrintRune(c)
+						z01.PrintRune(d)
+						if !(a == '0' && b == '1' && c == '0' && d == '0') {
+							z01.PrintRune(',')
+							z01.PrintRune(' ')
+						}
 					}
 				}
 			}
