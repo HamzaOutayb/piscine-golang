@@ -5,7 +5,7 @@ func RockAndRoll(n int) string {
 	if n%2 == 0 && n%3 == 0 {
 		r = "rock and roll\n"
 	} else if n < 0 {
-		r = "is negative\n"
+		r = "error: number is negative\n"
 	} else if n%3 == 0 {
 		r = "roll\n"
 	} else if n%2 == 0 {
