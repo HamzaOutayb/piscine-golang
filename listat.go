@@ -6,7 +6,6 @@ func ListAt(l *NodeL, pos int) *NodeL {
 			return nil
 		}
 		l = l.Next
-
 	}
 	return l
 }
