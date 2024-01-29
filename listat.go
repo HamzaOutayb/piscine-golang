@@ -1,4 +1,4 @@
-package main
+package piscine
 
 type NodeL struct {
 	Data interface{}
@@ -6,7 +6,8 @@ type NodeL struct {
 }
 
 func ListAt(l *NodeL, pos int) *NodeL {
-	n := &NodeL{Data: pos, Next: l.Head}
-	l.Head = n
-	return int(n + pos)
+	for i := 0; i < pos; i++ {
+		l = l.Next
+	}
+	return l 
 }
