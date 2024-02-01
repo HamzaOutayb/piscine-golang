@@ -8,6 +8,7 @@ func IsPositiveNode(node *NodeL) bool {
 		return false
 	}
 }
+
 func IsAlNode(node *NodeL) bool {
 	switch node.Data.(type) {
 	case int, float32, float64, byte:
@@ -16,6 +17,7 @@ func IsAlNode(node *NodeL) bool {
 		return true
 	}
 }
+
 func ListForEachIf(l *List, f func(*NodeL), cond func(*NodeL) bool) {
 	c := l.Head
 	for c != nil {
